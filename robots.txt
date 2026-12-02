@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# CANONICAL: adjust host/path to the final deploy URL
+Sitemap: https://yusufmawj.github.io/yusufwave/sitemap.xml
